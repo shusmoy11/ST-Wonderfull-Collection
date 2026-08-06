@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | ST Wonderful Collection — Premium Fashion Accessories</title>
+  <meta name="description" content="Browse the ST Wonderful Collection gallery — luxury watches, belts, sunglasses, wallets, bags, perfumes and gift items from our Sherpur store.">
+  <meta name="author" content="ST Wonderful Collection">
+  <meta name="theme-color" content="#5c3a21">
+  <link rel="icon" href="icons/logo-mark.svg" type="image/svg+xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gallery | ST Wonderful Collection">
+  <meta property="og:description" content="Premium watches, belts, sunglasses, wallets, bags, perfumes &amp; more from our Sherpur store.">
+  <meta property="og:url" content="https://stwonderfulcollection.com/gallery.html">
+  <meta property="og:site_name" content="ST Wonderful Collection">
+  <meta property="og:image" content="images/og-cover.svg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gallery | ST Wonderful Collection">
+  <meta name="twitter:description" content="A glimpse of our premium fashion accessories collection.">
+  <meta name="twitter:image" content="images/og-cover.svg">
+
+  <script>document.documentElement.className += ' js';</script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <img class="preloader-logo" src="icons/logo-mark.svg" alt="ST Wonderful Collection logo" width="92" height="92">
+      <p class="preloader-name">ST Wonderful Collection</p>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ST Wonderful Collection — Home">
+        <img class="brand-mark" src="icons/logo-mark.svg" alt="" width="48" height="48">
+        <span class="brand-text">
+          <span class="brand-name">ST Wonderful</span>
+          <span class="brand-tag">Collection</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a class="nav-link" href="products.html" data-i18n="nav.products">Products</a></li>
+          <li><a class="nav-link" href="index.html#categories" data-i18n="nav.categories">Categories</a></li>
+          <li><a class="nav-link" href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a class="nav-link active" href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a class="nav-link" href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switcher"></div>
+        <button class="icon-btn" id="searchToggle" type="button" aria-label="Search products" data-i18n-aria="common.searchAria" aria-haspopup="true" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <a class="btn btn-wa btn-header-wa" href="https://wa.me/8801XXXXXXXXX" data-whatsapp-generic target="_blank" rel="noopener">
+          <img class="ico" src="icons/whatsapp.svg" alt="" aria-hidden="true"><span data-i18n="common.orderNow">Order Now</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" data-i18n-aria="common.openMenu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-head">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="icons/logo-mark.svg" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">ST Wonderful</span>
+          <span class="brand-tag">Collection</span>
+        </span>
+      </a>
+      <button class="mobile-close" id="mobileClose" type="button" aria-label="Close menu" data-i18n-aria="common.closeMenu">&times;</button>
+    </div>
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-list" id="mobileNavList"></ul>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a class="btn btn-wa" href="https://wa.me/8801XXXXXXXXX" data-whatsapp-generic target="_blank" rel="noopener">
+        <img class="ico" src="icons/whatsapp.svg" alt="" aria-hidden="true"><span data-i18n="common.orderWa">Order on WhatsApp</span>
+      </a>
+      <a class="btn btn-outline-dark" href="products.html" data-i18n="common.browseAll">Browse All Products</a>
+    </div>
+  </div>
+
+  <!-- ============ SEARCH OVERLAY ============ -->
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true" role="search">
+    <form class="search-form" action="products.html" method="get">
+      <svg class="search-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="search" id="searchInput" name="search" placeholder="Search watches, belts, sunglasses, perfumes..." data-i18n-placeholder="common.searchPlaceholder" autocomplete="off" aria-label="Search products" data-i18n-aria="common.searchAria">
+      <button class="btn btn-primary btn-sm" type="submit" data-i18n="common.search">Search</button>
+      <button class="search-close" id="searchClose" type="button" aria-label="Close search" data-i18n-aria="common.closeSearch">&times;</button>
+    </form>
+    <div class="search-suggest">
+      <span data-i18n="common.popular">Popular:</span>
+      <a href="products.html?search=watch">Watches</a>
+      <a href="products.html?search=sunglasses">Sunglasses</a>
+      <a href="products.html?search=perfume">Perfumes</a>
+      <a href="products.html?search=wallet">Wallets</a>
+      <a href="products.html?search=gift">Gifts</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ PAGE HERO ============ -->
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="hero-anim d1" data-i18n-html="page.gallery.title">Our <span class="gradient-text">Gallery</span></h1>
+        <p class="hero-anim d2" data-i18n="page.gallery.sub">A visual journey through the styles, products and moments that define our store.</p>
+        <nav class="breadcrumb hero-anim d3" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <span>/</span>
+          <span data-i18n="nav.gallery">Gallery</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============ MASONRY GALLERY ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item reveal reveal-zoom">
+            <img src="images/gallery/gallery-2.svg" alt="Timeless luxury watches collection" data-caption-key="gal.1" data-caption="Timeless Luxury Watches" loading="lazy" decoding="async" width="640" height="512">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="cat.Watches">Watches</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal-zoom" data-delay="1">
+            <img src="images/gallery/gallery-3.svg" alt="Luxury perfume collection" data-caption-key="gal.2" data-caption="Luxury Perfumes" loading="lazy" decoding="async" width="640" height="736">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="cat.Perfumes">Perfumes</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal-zoom" data-delay="2">
+            <img src="images/gallery/gallery-4.svg" alt="Designer handbags and bags" data-caption-key="gal.3" data-caption="Designer Bags" loading="lazy" decoding="async" width="640" height="560">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="cat.Bags">Bags</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal-zoom" data-delay="3">
+            <img src="images/gallery/gallery-5.svg" alt="Fine fashion accessories including jewelry" data-caption-key="gal.4" data-caption="Fine Accessories" loading="lazy" decoding="async" width="640" height="768">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="cat.Accessories">Accessories</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal-zoom" data-delay="4">
+            <img src="images/gallery/gallery-6.svg" alt="Celebration gift boxes and hampers" data-caption-key="gal.5" data-caption="Celebration Gifts" loading="lazy" decoding="async" width="640" height="496">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="cat.Gift Items">Gift Items</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal-zoom" data-delay="5">
+            <img src="images/gallery/gallery-1.svg" alt="Classic aviator and round sunglasses" data-caption-key="gal.6" data-caption="Classic Sunglasses" loading="lazy" decoding="async" width="640" height="800">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="cat.Sunglasses">Sunglasses</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal-zoom">
+            <img src="images/products/watches-2.svg" alt="Classic silver chronograph watches" data-caption-key="gal.7" data-caption="Classic Chronographs" loading="lazy" decoding="async" width="640" height="640">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="gal.7">Classic Watches</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal-zoom" data-delay="1">
+            <img src="images/products/belts-1.svg" alt="Genuine leather belts with premium buckles" data-caption-key="gal.8" data-caption="Genuine Leather Belts" loading="lazy" decoding="async" width="640" height="640">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="gal.8">Premium Belts</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal-zoom" data-delay="2">
+            <img src="images/products/sunglasses-2.svg" alt="Trendy polarized sunglasses" data-caption-key="gal.9" data-caption="Trendy Sunglasses" loading="lazy" decoding="async" width="640" height="640">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="gal.9">Trendy Sunglasses</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal-zoom" data-delay="3">
+            <img src="images/products/wallets-1.svg" alt="Genuine leather wallets" data-caption-key="gal.10" data-caption="Genuine Wallets" loading="lazy" decoding="async" width="640" height="640">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="cat.Wallets">Wallets</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal-zoom" data-delay="4">
+            <img src="images/products/perfumes-2.svg" alt="Luxury perfume bottles" data-caption-key="gal.11" data-caption="Luxury Perfumes" loading="lazy" decoding="async" width="640" height="640">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="gal.11">Perfumes</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal reveal-zoom" data-delay="5">
+            <img src="images/products/gifts-2.svg" alt="Elegant gift box sets" data-caption-key="gal.12" data-caption="Elegant Gift Sets" loading="lazy" decoding="async" width="640" height="640">
+            <figcaption class="gallery-overlay"><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span><span class="gallery-caption" data-i18n="gal.12">Gift Sets</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BANNER ============ -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2 class="cta-title reveal" data-i18n="gallery.cta.title">Love What You See?</h2>
+        <p class="cta-sub reveal" data-delay="1" data-i18n="gallery.cta.sub">Order the exact style you like — simply send us a message and we'll take care of the rest.</p>
+        <div class="cta-actions reveal" data-delay="2">
+          <a class="btn btn-primary btn-lg btn-shine" href="products.html" data-i18n="gallery.cta.browse">Browse Products</a>
+          <a class="btn btn-wa btn-lg" href="https://wa.me/8801XXXXXXXXX" data-whatsapp-generic target="_blank" rel="noopener">
+            <img class="ico" src="icons/whatsapp.svg" alt="" aria-hidden="true"><span data-i18n="common.orderWa">Order on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <a class="brand" href="index.html">
+            <img class="brand-mark" src="icons/logo-mark.svg" alt="" width="48" height="48">
+          </a>
+          <p class="footer-brand-text">ST Wonderful Collection</p>
+          <p class="footer-about" data-i18n="footer.about">Premium quality watches, belts, sunglasses, wallets, bags, perfumes, caps and gift items — at affordable prices in the heart of Sherpur.</p>
+          <div class="social-links">
+            <a class="fb" href="https://facebook.com/STWonderfulCollection" target="_blank" rel="noopener" aria-label="Facebook"><img src="icons/facebook.svg" alt="Facebook" width="18" height="18"></a>
+            <a class="ig" href="https://instagram.com/STWonderfulCollection" target="_blank" rel="noopener" aria-label="Instagram"><img src="icons/instagram.svg" alt="Instagram" width="18" height="18"></a>
+            <a class="yt" href="https://youtube.com/@STWonderfulCollection" target="_blank" rel="noopener" aria-label="YouTube"><img src="icons/youtube.svg" alt="YouTube" width="18" height="18"></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.quick">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="products.html" data-i18n="nav.products">Products</a></li>
+            <li><a href="index.html#categories" data-i18n="nav.categories">Categories</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About</a></li>
+            <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.categories">Categories</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?category=Watches" data-i18n="cat.Watches">Watches</a></li>
+            <li><a href="products.html?category=Belts" data-i18n="cat.Belts">Belts</a></li>
+            <li><a href="products.html?category=Sunglasses" data-i18n="cat.Sunglasses">Sunglasses</a></li>
+            <li><a href="products.html?category=Wallets" data-i18n="cat.Wallets">Wallets</a></li>
+            <li><a href="products.html?category=Bags" data-i18n="cat.Bags">Bags</a></li>
+            <li><a href="products.html?category=Perfumes" data-i18n="cat.Perfumes">Perfumes</a></li>
+            <li><a href="products.html?category=Caps" data-i18n="cat.Caps">Caps</a></li>
+            <li><a href="products.html?category=Gift+Items" data-i18n="cat.Gift Items">Gift Items</a></li>
+            <li><a href="products.html?category=Accessories" data-i18n="cat.Accessories">Accessories</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.contact">Contact</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span data-i18n="footer.address">Kakoli Complex Road, Sherpur, Bangladesh</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+8801XXXXXXXXX">+880 1XXX-XXXXXX</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+              <a href="mailto:contact@stwonderfulcollection.com">contact@stwonderfulcollection.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <span data-i18n="footer.hours">Sat – Thu: 9:00 AM – 9:00 PM · Fri: 2:00 PM – 9:00 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n-html="footer.rights">&copy; <span id="year">2026</span> <a href="index.html">ST Wonderful Collection</a>. All rights reserved.</p>
+        <p data-i18n="footer.made">Made with care in Sherpur, Bangladesh</p>
+        <p class="footer-credit">Website Designed &amp; Developed by Shusmoy Saha</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview" data-i18n-aria="gal.dialog">
+    <button class="lightbox-btn lb-close" id="lightboxClose" type="button" aria-label="Close preview" data-i18n-aria="gal.close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lightbox-btn lb-prev" id="lightboxPrev" type="button" aria-label="Previous image" data-i18n-aria="gal.prev">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <button class="lightbox-btn lb-next" id="lightboxNext" type="button" aria-label="Next image" data-i18n-aria="gal.next">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ============ FLOATING BUTTONS ============ -->
+  <div class="fab-stack">
+    <a class="fab fab-wa" href="https://wa.me/8801XXXXXXXXX" data-whatsapp-generic target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-i18n-aria="common.chatWa">
+      <img src="icons/whatsapp.svg" alt="WhatsApp" width="26" height="26">
+      <span class="fab-label" data-i18n="common.chatWa">Chat on WhatsApp</span>
+    </a>
+    <a class="fab fab-msgr" href="https://m.me/STWonderfulCollection" data-messenger target="_blank" rel="noopener" aria-label="Chat on Messenger" data-i18n-aria="common.chatMsgr">
+      <img src="icons/messenger.svg" alt="Messenger" width="26" height="26">
+      <span class="fab-label" data-i18n="common.chatMsgr">Chat on Messenger</span>
+    </a>
+  </div>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top" data-i18n-aria="common.toTop">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/animation.js"></script>
+</body>
+</html>

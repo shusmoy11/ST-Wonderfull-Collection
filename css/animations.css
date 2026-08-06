@@ -1,0 +1,146 @@
+/* ============================================================
+   ST WONDERFUL COLLECTION — Animations & Scroll Reveal
+   Keyframes + entrance/reveal helpers + micro-interactions
+   ============================================================ */
+
+/* ---------- KEYFRAMES ---------- */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(34px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+  from { opacity: 0; transform: scale(.86); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(26px) scale(.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-16px); }
+}
+
+@keyframes pop {
+  0% { transform: scale(0); opacity: 0; }
+  60% { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes ping {
+  0% { box-shadow: 0 0 0 0 rgba(255, 122, 47, .6); }
+  70% { box-shadow: 0 0 0 12px rgba(255, 122, 47, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 122, 47, 0); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: .85; transform: translate(-50%, -50%) scale(1); }
+  50% { opacity: 1; transform: translate(-50%, -50%) scale(1.12); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(7px); }
+}
+
+@keyframes loaderSlide {
+  0% { transform: translateX(-110%); }
+  100% { transform: translateX(280%); }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% center; }
+  100% { background-position: 220% center; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---------- HERO ENTRANCE ANIMATIONS ---------- */
+.hero-anim {
+  opacity: 0;
+  animation: fadeUp .9s cubic-bezier(.22, .61, .36, 1) forwards;
+}
+.hero-anim.d1 { animation-delay: .15s; }
+.hero-anim.d2 { animation-delay: .3s; }
+.hero-anim.d3 { animation-delay: .45s; }
+.hero-anim.d4 { animation-delay: .6s; }
+.hero-anim.d5 { animation-delay: .75s; }
+.hero-anim.zoom { animation-name: zoomIn; }
+.hero-anim.fade { animation-name: fadeIn; }
+
+/* Product cards — staggered entrance whenever they render */
+.product-card {
+  animation: cardIn .55s cubic-bezier(.22, .61, .36, 1) both;
+}
+
+/* ---------- SCROLL REVEAL ----------
+   Applied only when JS is available (.js on <html>).
+   animation.js adds .in-view as elements enter the viewport. */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .8s cubic-bezier(.22, .61, .36, 1), transform .8s cubic-bezier(.22, .61, .36, 1);
+  will-change: opacity, transform;
+}
+.js .reveal.in-view {
+  opacity: 1;
+  transform: none;
+}
+
+.js .reveal-left { transform: translateX(-44px); }
+.js .reveal-right { transform: translateX(44px); }
+.js .reveal-zoom { transform: scale(.9); }
+.js .reveal-zoom.in-view { transform: none; }
+
+/* Stagger via data-delay attribute (1–6) */
+.js .reveal[data-delay="1"] { transition-delay: .1s; }
+.js .reveal[data-delay="2"] { transition-delay: .2s; }
+.js .reveal[data-delay="3"] { transition-delay: .3s; }
+.js .reveal[data-delay="4"] { transition-delay: .4s; }
+.js .reveal[data-delay="5"] { transition-delay: .5s; }
+.js .reveal[data-delay="6"] { transition-delay: .6s; }
+
+/* ---------- MICRO-INTERACTIONS ---------- */
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+/* Logo mark gentle float in footer/header brand */
+.brand-mark {
+  animation: float 5s ease-in-out infinite;
+}
+
+/* ---------- REDUCED MOTION ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    transition-delay: 0ms !important;
+  }
+
+  .js .reveal { opacity: 1; transform: none; }
+  .hero-anim { opacity: 1; animation: none; }
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="FASHION ACCESSORIES">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2f6e"/>
+      <stop offset="1" stop-color="#2560d4"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7dd8a"/>
+      <stop offset="0.5" stop-color="#e7bc4f"/>
+      <stop offset="1" stop-color="#c1902a"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="660" cy="120" r="250" fill="url(#spot)"/>
+  <circle cx="110" cy="720" r="230" fill="url(#spot)"/>
+  <rect x="0" y="0" width="800" height="12" fill="url(#gold)"/>
+<linearGradient id="gem" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#7ff0c0"/>
+  <stop offset="1" stop-color="#22a06a"/>
+</linearGradient>
+<g transform="translate(400 400)">
+  <path d="M -210 120 Q 0 340 210 120" fill="none" stroke="url(#gold)" stroke-width="11"/>
+  <polygon points="0,148 68,270 0,362 -68,270" fill="url(#gem)" stroke="#0d122b" stroke-width="6"/>
+  <circle cx="0" cy="270" r="16" fill="#0d122b"/>
+  <path d="M -330 -140 v34 M -347 -123 h34" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 300 -80 v22 M 289 -91 h22" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
+  <path d="M -240 60 v26 M -253 47 h26" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+</g>
+  <text x="400" y="742" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" letter-spacing="16" fill="url(#gold)">FASHION ACCESSORIES</text>
+</svg>

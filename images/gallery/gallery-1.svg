@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="SIGNATURE SUNGLASSES">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10243f"/>
+      <stop offset="1" stop-color="#2f63c8"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7dd8a"/>
+      <stop offset="0.5" stop-color="#e7bc4f"/>
+      <stop offset="1" stop-color="#c1902a"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="680" cy="120" r="240" fill="url(#spot)"/>
+  <circle cx="110" cy="880" r="220" fill="url(#spot)"/>
+  <circle cx="400" cy="500" r="272" fill="none" stroke="url(#gold)" stroke-opacity="0.18" stroke-width="3"/>
+  <circle cx="400" cy="500" r="300" fill="none" stroke="url(#gold)" stroke-opacity="0.08" stroke-width="2"/>
+<g transform="translate(400 500)">
+  <path d="M -350 -24 L -300 -60" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 350 -24 L 300 -60" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+  <rect x="-300" y="-100" width="220" height="144" rx="50" fill="#0d122b" stroke="url(#gold)" stroke-width="9"/>
+  <rect x="80" y="-100" width="220" height="144" rx="50" fill="#0d122b" stroke="url(#gold)" stroke-width="9"/>
+  <path d="M -72 -46 Q 0 -86 72 -46" fill="none" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M -246 -44 Q -246 -66 -234 -78" stroke="#f4f6fb" stroke-width="11" stroke-linecap="round"/>
+  <path d="M 246 -44 Q 246 -66 234 -78" stroke="#f4f6fb" stroke-width="11" stroke-linecap="round"/>
+</g>
+  <text x="400" y="976" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="12" fill="url(#gold)">SIGNATURE SUNGLASSES</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920" role="img" aria-label="LUXURY PERFUMES">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c3f6e"/>
+      <stop offset="1" stop-color="#3a6fd0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7dd8a"/>
+      <stop offset="0.5" stop-color="#e7bc4f"/>
+      <stop offset="1" stop-color="#c1902a"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="920" fill="url(#bg)"/>
+  <circle cx="680" cy="120" r="240" fill="url(#spot)"/>
+  <circle cx="110" cy="800" r="220" fill="url(#spot)"/>
+  <circle cx="400" cy="460" r="272" fill="none" stroke="url(#gold)" stroke-opacity="0.18" stroke-width="3"/>
+  <circle cx="400" cy="460" r="300" fill="none" stroke="url(#gold)" stroke-opacity="0.08" stroke-width="2"/>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#d8f0ff"/>
+  <stop offset="1" stop-color="#7fc2f5"/>
+</linearGradient>
+<g transform="translate(400 460)">
+  <rect x="-120" y="40" width="240" height="300" rx="44" fill="url(#glass)" stroke="url(#gold)" stroke-width="7"/>
+  <rect x="-84" y="108" width="168" height="124" rx="14" fill="#0d122b"/>
+  <rect x="-64" y="128" width="128" height="20" rx="6" fill="url(#gold)"/>
+  <rect x="-30" y="-30" width="60" height="80" rx="8" fill="url(#gold)"/>
+  <rect x="-60" y="-122" width="120" height="102" rx="20" fill="url(#gold)"/>
+  <rect x="-46" y="-108" width="92" height="74" rx="12" fill="#0d122b"/>
+  <path d="M -66 210 L 66 210" stroke="#ffffff" stroke-width="7" opacity="0.5" stroke-linecap="round"/>
+  <path d="M -86 70 Q -40 20 0 60" stroke="#ffffff" stroke-width="7" fill="none" opacity="0.7" stroke-linecap="round"/>
+</g>
+  <text x="400" y="896" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="12" fill="url(#gold)">LUXURY PERFUMES</text>
+</svg>

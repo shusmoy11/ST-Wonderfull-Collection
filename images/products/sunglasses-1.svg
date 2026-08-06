@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="CLASSIC SUNGLASSES">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10243f"/>
+      <stop offset="1" stop-color="#1f4e8c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7dd8a"/>
+      <stop offset="0.5" stop-color="#e7bc4f"/>
+      <stop offset="1" stop-color="#c1902a"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="660" cy="120" r="250" fill="url(#spot)"/>
+  <circle cx="110" cy="720" r="230" fill="url(#spot)"/>
+  <rect x="0" y="0" width="800" height="12" fill="url(#gold)"/>
+<g transform="translate(400 400)">
+  <path d="M -350 -24 L -300 -60" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 350 -24 L 300 -60" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+  <rect x="-300" y="-100" width="220" height="144" rx="50" fill="#0d122b" stroke="url(#gold)" stroke-width="9"/>
+  <rect x="80" y="-100" width="220" height="144" rx="50" fill="#0d122b" stroke="url(#gold)" stroke-width="9"/>
+  <path d="M -72 -46 Q 0 -86 72 -46" fill="none" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M -246 -44 Q -246 -66 -234 -78" stroke="#f4f6fb" stroke-width="11" stroke-linecap="round"/>
+  <path d="M 246 -44 Q 246 -66 234 -78" stroke="#f4f6fb" stroke-width="11" stroke-linecap="round"/>
+</g>
+  <text x="400" y="742" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" letter-spacing="16" fill="url(#gold)">CLASSIC SUNGLASSES</text>
+</svg>
